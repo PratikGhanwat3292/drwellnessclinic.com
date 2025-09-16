@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services - Dr Wellness Ayurveda & Aesthetics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Start Navbar -->
+<header class="navbar-wrapper border-bottom">
+  <!-- Desktop & Tablet Header (Top Row) -->
+<div class="container-fluid px-4 py-2 d-none d-md-flex justify-content-between align-items-center position-relative mt-3">
+  <!-- Social Icons -->
+  <div class="d-flex social-icons">
+    <a href="#"><i class="fab fa-facebook-f me-2 text-primary"></i></a>
+    <a href="#"><i class="fab fa-twitter me-2 text-primary"></i></a>
+    <a href="#"><i class="fab fa-instagram me-2 text-primary"></i></a>
+    <a href="#"><i class="fab fa-youtube text-primary"></i></a>
+  </div>
+
+  <!-- Centered Logo -->
+  <div class="logo position-absolute start-50 translate-middle-x">
+   <a href="index.html">
+      <img src="images/logo.jpg" alt="Wellness Logo" />
+    </a>
+  </div>
+
+  <!-- Top Links -->
+  <div class="top-links d-none d-md-flex">
+    <!-- <a href="#">Patient portal</a>
+    <a href="#">Pay bill</a>
+    <a href="#">Financing</a> -->
+  </div>
+</div>
+
+<!-- Desktop & Tablet Main Nav Menu -->
+<div class="container-fluid d-none d-md-block py-2 border-top mt-5 mb-5">
+  <nav class="d-flex justify-content-center gap-4 main-nav">
+    <a class="nav-link text-dark" href="index.html">Home</a>
+    <a class="nav-link text-dark active" href="services.html">Services</a>
+    <a class="nav-link text-dark" href="about.html">About</a>
+    <!-- <a class="nav-link text-dark" href="#">Membership</a>
+    <a class="nav-link text-dark" href="#">Page</a>
+    <a class="nav-link text-dark" href="#">Blog & News</a> -->
+    <a class="nav-link text-dark" href="contact.html">Contact</a>
+  </nav>
+</div>
+
+  <!-- Tablet & Mobile Header -->
+  <div class="d-flex d-md-none justify-content-between align-items-center px-3 py-2 tablet-header">
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f text-primary me-2"></i></a>
+      <a href="#"><i class="fab fa-twitter text-primary me-2"></i></a>
+    </div>
+
+    <!-- Logo -->
+    <img src="images/logo1.png " alt="Logo" class="tablet-logo" />
+
+    <!-- Menu Toggler -->
+    <button class="navbar-toggler" type="button" onclick="document.getElementById('mobileMenu').classList.add('show')">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobileMenu" class="mobile-nav-overlay d-md-none">
+    <button class="close-btn" onclick="document.getElementById('mobileMenu').classList.remove('show')">&times;</button>
+    <div class="text-center my-3">
+      <img src="images/logo1.png " alt="Logo" height="40" />
+    </div>
+    <ul class="navbar-nav flex-column align-items-center">
+      <li class="nav-item"><a class="nav-link text-dark" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link text-dark active" href="services.html">Services</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="about.html">About</a></li>
+      <!-- <li class="nav-item"><a class="nav-link text-dark" href="#">Membership</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="#">Page</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="#">Blog & News</a></li> -->
+      <li class="nav-item"><a class="nav-link text-dark" href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<!-- End Navbar -->
+
+<!-- Page Header -->
+<section class="page-header py-5 mb-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+  <div class="container text-center">
+    <h1 class="display-4 fw-bold mb-3" data-aos="fade-up" data-aos-duration="1000">Our Services</h1>
+    <p class="lead text-muted" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">Comprehensive wellness solutions combining Ayurveda with modern aesthetics</p>
+    <nav aria-label="breadcrumb" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none" style="color: #c89b3c;">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Services</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- Core Services Section -->
+<section class="container py-5">
+  <div class="text-center mb-5">
+    <small class="text-primary text-uppercase fw-semibold">🌿 OUR CORE EXPERTISE</small>
+    <h2 class="display-5 fw-bold">Signature Services</h2>
+    <p class="lead text-muted">Experience the perfect harmony of healing, rejuvenation, and transformation</p>
+  </div>
+  
+  <div class="row g-4">
+    <!-- Service 1 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-heart-pulse text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">1</span> Nadi Parikshan -- Pulse Diagnosis</h4>
+            <p class="text-muted mb-3">Discover the language of your body through the ancient art of Nadi Parikshan. This powerful Ayurvedic diagnostic method helps us understand your unique body constitution, detect imbalances, and create a treatment plan tailored just for you.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-person-arms-up text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">2</span> Holistic Body Therapies</h4>
+            <p class="text-muted mb-3">Indulge in deeply relaxing Ayurvedic therapies designed to melt away stress, improve circulation, and revive your energy. From head massages to full-body rejuvenation, every session is a step towards mind-body harmony.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 3 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-stars text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">3</span> Regenerative Facials</h4>
+            <p class="text-muted mb-3">Advanced skin treatments that combine Ayurvedic botanicals and modern dermal science to boost collagen, hydrate deeply, and give your skin a healthy, luminous glow. Perfect for skin revival at any age.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 4 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-hourglass-split text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">4</span> Anti-Aging Solutions</h4>
+            <p class="text-muted mb-3">Smooth, firm, and lift with non-invasive anti-aging solutions. By merging herbal actives with advanced aesthetic technology, we help you age gracefully while keeping your skin vibrant and youthful.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 5 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-shield-heart text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">5</span> Pain Management Therapies</h4>
+            <p class="text-muted mb-3">Comprehensive solutions for joint, muscle, and chronic pain through a combination of Ayurvedic healing and modern medical techniques for lasting relief and improved mobility.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 6 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-palette text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">6</span> Skin & Hair Aesthetic Treatments</h4>
+            <p class="text-muted mb-3">Targeted solutions for pigmentation, acne, scars, premature aging, and hair loss using customized, science-backed protocols for visible and lasting results.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 7 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="700">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-activity text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">7</span> Weight Management & Detox</h4>
+            <p class="text-muted mb-3">Personalized Ayurvedic and nutrition-guided programs for sustainable weight loss, improved metabolism, and overall vitality without extreme diets or unsafe shortcuts.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 8 -->
+    <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800">
+      <div class="service-card bg-white rounded-3 shadow-sm p-4 h-100 border-start border-5 border-primary">
+        <div class="d-flex align-items-start">
+          <div class="service-icon me-3 flex-shrink-0">
+            <i class="bi bi-lightning text-primary" style="font-size: 2.5rem;"></i>
+          </div>
+          <div>
+            <h4 class="fw-bold mb-3"><span class="number-badge">8</span> Laser & Advanced Technology</h4>
+            <p class="text-muted mb-3">FDA-approved technologies for hair removal, skin brightening, blemish reduction, and texture refinement using the latest in aesthetic technology.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Signature Services Highlight -->
+<section class="py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold">Our Signature Services</h2>
+    </div>
+    
+    <div class="row g-4">
+      <!-- Ayurvedic Healing -->
+      <div class="col-lg-4" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="signature-service-card bg-white rounded-3 shadow p-4 text-center h-100">
+          <div class="mb-4">
+            <img src="images/Dermajpg-01.jpg" alt="Ayurvedic Healing" class="img-fluid rounded-3" style="height: 200px; width: 100%; object-fit: cover;">
+          </div>
+          <h4 class="fw-bold mb-3">🌿 Ayurvedic Healing</h4>
+          <p class="text-muted mb-4">From chronic pain to digestive issues, Ayurvedic therapies aim to heal the body from the inside out. We focus on restoring natural balance, detoxifying the system, and enhancing overall vitality.</p>
+          <a href="#" class="btn btn-primary custom-btn">Explore Treatments</a>
+        </div>
+      </div>
+
+      <!-- Permanent Makeup -->
+      <div class="col-lg-4" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
+        <div class="signature-service-card bg-white rounded-3 shadow p-4 text-center h-100">
+          <div class="mb-4">
+            <img src="images/Dermajpg-02.jpg" alt="Permanent Makeup" class="img-fluid rounded-3" style="height: 200px; width: 100%; object-fit: cover;">
+          </div>
+          <h4 class="fw-bold mb-3">💄 Permanent Makeup</h4>
+          <p class="text-muted mb-4">Wake up ready! Our safe, natural-looking permanent makeup techniques for eyebrows, eyeliner, and lips give you confidence and convenience all day convenience, every day.</p>
+          <a href="#" class="btn btn-primary custom-btn">Explore Treatments</a>
+        </div>
+      </div>
+
+      <!-- Clinical Cosmetic -->
+      <div class="col-lg-4" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="400">
+        <div class="signature-service-card bg-white rounded-3 shadow p-4 text-center h-100">
+          <div class="mb-4">
+            <img src="images/Dermajpg-03.jpg" alt="Clinical Cosmetic" class="img-fluid rounded-3" style="height: 200px; width: 100%; object-fit: cover;">
+          </div>
+          <h4 class="fw-bold mb-3">✨ Clinical Cosmetic Treatments</h4>
+          <p class="text-muted mb-4">From acne and pigmentation to scar and hair fall treatments, our cosmetic dermatology services use cutting-edge equipment and expert care for visible, lasting results.</p>
+          <a href="#" class="btn btn-primary custom-btn" >Explore Treatments</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Treatment Process -->
+<section class="container py-5">
+  <div class="text-center mb-5">
+    <small class="text-primary text-uppercase fw-semibold">TREATMENT PROCESS</small>
+    <h2 class="display-5 fw-bold">Your Journey to Wellness</h2>
+  </div>
+  
+  <div class="row g-4">
+    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration="1000">
+      <div class="process-step text-center">
+        <div class="step-number custom-circle text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+          <span class="fw-bold fs-4 custom-bg" >1</span>
+        </div>
+        <h5 class="fw-bold mb-3">Consultation</h5>
+        <p class="text-muted">Comprehensive assessment of your health and aesthetic goals</p>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+      <div class="process-step text-center">
+        <div class="step-number custom-circle text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+          <span class="fw-bold fs-4">2</span>
+        </div>
+        <h5 class="fw-bold mb-3">Diagnosis</h5>
+        <p class="text-muted">Nadi Parikshan and modern diagnostic techniques for accurate assessment</p>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+      <div class="process-step text-center">
+        <div class="step-number custom-circle text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+          <span class="fw-bold fs-4 custom-bg">3</span>
+        </div>
+        <h5 class="fw-bold mb-3">Personalized Plan</h5>
+        <p class="text-muted">Custom treatment protocol combining Ayurveda and modern techniques</p>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+      <div class="process-step text-center">
+        <div class="step-number custom-circle text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px;">
+          <span class="fw-bold fs-4">4</span>
+        </div>
+        <h5 class="fw-bold mb-3">Results</h5>
+        <p class="text-muted">Ongoing monitoring and adjustments for optimal outcomes</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="container my-5">
+  <div class="row cta-box bg-white shadow rounded py-4 px-3 align-items-center justify-content-between text-center text-md-start">
+    <div class="col-md-5 d-flex align-items-center gap-3">
+       <a href="contact.html" class="clickable-circle">
+      <div class="cta-icon rounded-circle bg-icon d-flex align-items-center justify-content-center">
+        <i class="fas fa-calendar-check text-white"></i>
+      </div>
+      </a>
+      <div>
+        <small class="text-muted fst-italic">Ready to Transform Your Wellness?</small><br>
+        <a href="contact.html" class="clickable-text">
+        <strong class="text-primary fs-5">Book Your Consultation</strong>
+        </a>
+      </div>
+    </div>
+
+    <div class="d-none d-md-block col-md-1 text-center">
+      <div class="vr mx-auto" style="height: 60px;"></div>
+    </div>
+
+    <div class="col-md-5 d-flex align-items-center gap-3 mt-4 mt-md-0 justify-content-md-end">
+      <div class="text-end">
+        <small class="text-muted fst-italic">Experience Holistic Healing</small><br>
+        <a href="https://wa.me/7219030261" target="_blank" class="clickable-text">
+        <strong class="text-primary fs-5">Start Your Journey Today</strong>
+        </a>
+      </div>  
+      <a href="https://wa.me/7219030261" target="_blank" class="clickable-circle" style="text-decoration: none; color: inherit;">
+      <div class="cta-icon rounded-circle bg-icon d-flex align-items-center justify-content-center">
+        <i class="fas fa-phone-alt text-white"></i>
+      </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="pt-5 pb-3 footer" >
+  <div class="container">
+    <div class="row gy-4">
+      <!-- Left Side -->
+      <div class="col-lg-4">
+        <div class="mb-3">
+          <img src="images/logo1.png" alt="Logo" class="mb-2" width="150" height="150px">
+          <p class="text-muted">At Dr Wellness, beauty is more than skin deep — it is a reflection of inner health and balance</p>
+        </div>
+
+        <!-- Email form -->
+        <form class="d-flex mb-3 position-relative" style="max-width: 300px;">
+          <input type="email" class="form-control border-0 border-bottom rounded-0 bg-transparent" placeholder="Your email address">
+          <button type="submit" class="btn bg-icon position-absolute end-0 top-0"><i class="bi bi-arrow-right"></i></button>
+        </form>
+        <small class="text-muted">Newsletter Receive the latest news from us.</small>
+
+        <!-- Social icons -->
+        <div class="mt-3 ">
+          <p class="mb-1 text-muted mb-4">Follow us on :</p>
+          <div class="d-flex gap-2">
+            <a href="#"><i class="bi bi-facebook text-white bg-icon p-2 rounded"></i></a>
+            <a href="#"><i class="bi bi-twitter text-white bg-icon p-2 rounded"></i></a>
+            <a href="#"><i class="bi bi-instagram text-white bg-icon p-2 rounded"></i></a>
+            <a href="#"><i class="bi bi-youtube text-white bg-icon p-2 rounded"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="col-lg-8">
+        <div class="row">
+          <!-- About -->
+          <div class="col-6 col-md-3">
+            <h6 class="fw-bold text-dark">About</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-muted text-decoration-none">Patient Forms</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Patient Portal</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Insurance</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Pricing</a></li>
+            </ul>
+          </div>
+          <!-- Services -->
+          <div class="col-6 col-md-3">
+            <h6 class="fw-bold text-dark">Services</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-muted text-decoration-none">General Dermatology</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Cosmetic Dermatology</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Skincare Product</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Plastic Surgery</a></li>
+            </ul>
+          </div>
+          <!-- Working hours -->
+          <div class="col-12 col-md-6">
+            <h6 class="fw-bold text-dark">Working hours</h6>
+            <p class="text-muted mb-1">Mon — Fri: 10.00 am — 18:00 pm</p>
+            <p class="text-muted mb-3">Saturday: 10:00 am — 17:00 pm</p>
+
+            <h6 class="fw-bold text-dark">Our address</h6>
+            <p class="text-muted">9 AVENUES COMMERCIAL BUILDING, NEEL 9 , ABOVE CCD 
+              2 FLOOR, WAKAD PUNE 411057</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="text-center mt-4 pt-3 border-top">
+      <small class="text-muted">Copyright © 2025 | powered by 
+        <a href="https://imagin8tech.com" 
+           target="_blank" 
+           style="text-decoration: none; color: #c89b3c;">
+           Imagin8 Technologies
+        </a>
+      </small>
+    </div>
+  </div>
+</footer>
+
+<!-- AOS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

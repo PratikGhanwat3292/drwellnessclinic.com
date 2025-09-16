@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dr Wellness Clinic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Start Navbar -->
+<header class="navbar-wrapper border-bottom">
+  <!-- Desktop & Tablet Header (Top Row) -->
+<div class="container-fluid px-4 py-2 d-none d-md-flex justify-content-between align-items-center position-relative mt-3">
+  <!-- Social Icons -->
+  <div class="d-flex social-icons">
+    <a href="#"><i class="fab fa-facebook-f me-2 text-primary"></i></a>
+    <a href="#"><i class="fab fa-twitter me-2 text-primary"></i></a>
+    <a href="#"><i class="fab fa-instagram me-2 text-primary"></i></a>
+    <a href="#"><i class="fab fa-youtube text-primary"></i></a>
+  </div>
+
+  <!-- Centered Logo -->
+  <div class="logo position-absolute start-50 translate-middle-x">
+    <a href="index.html">
+      <img src="images/logo.jpg" alt="Wellness Logo" />
+    </a>
+  </div>
+
+  <!-- Top Links -->
+  <div class="top-links d-none d-md-flex">
+    <!-- <a href="#">Patient portal</a>
+    <a href="#">Pay bill</a>
+    <a href="#">Financing</a> -->
+  </div>
+</div>
+
+<!-- Desktop & Tablet Main Nav Menu -->
+<div class="container-fluid d-none d-md-block py-2 border-top mt-5 mb-5">
+  <nav class="d-flex justify-content-center gap-4 main-nav">
+    <a class="nav-link text-dark" href="index.html">Home</a>
+    <a class="nav-link text-dark" href="services.html">Services</a>
+    <a class="nav-link text-dark" href="about.html">About</a>
+    <!-- <a class="nav-link text-dark" href="#">Membership</a>
+    <a class="nav-link text-dark" href="#">Page</a>
+    <a class="nav-link text-dark" href="#">Blog & News</a> -->
+    <a class="nav-link text-dark" href="contact.html">Contact</a>
+  </nav>
+</div>
+
+
+  <!-- Tablet & Mobile Header -->
+  <div class="d-flex d-md-none justify-content-between align-items-center px-3 py-2 tablet-header">
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f text-primary me-2"></i></a>
+      <a href="#"><i class="fab fa-twitter text-primary me-2"></i></a>
+    </div>
+
+    <!-- Logo -->
+    <img src="images/logo1.png " alt="Logo" class="tablet-logo" />
+
+    <!-- Menu Toggler -->
+    <button class="navbar-toggler" type="button" onclick="document.getElementById('mobileMenu').classList.add('show')">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobileMenu" class="mobile-nav-overlay d-md-none">
+    <button class="close-btn" onclick="document.getElementById('mobileMenu').classList.remove('show')">&times;</button>
+    <div class="text-center my-3">
+      <img src="images/logo1.png " alt="Logo" height="40" />
+    </div>
+    <ul class="navbar-nav flex-column align-items-center">
+      <li class="nav-item"><a class="nav-link text-dark" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="services.html">Services</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="about.html">About</a></li>
+      <!-- <li class="nav-item"><a class="nav-link text-dark" href="#">Membership</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="#">Page</a></li>
+      <li class="nav-item"><a class="nav-link text-dark" href="#">Blog & News</a></li> -->
+      <li class="nav-item"><a class="nav-link text-dark" href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<!-- End Navbar -->
+
+
+ <section class="hero-section g-0">
+    <!-- Left Content -->
+    <div class="hero-content ">
+      <h1 class="hero-title" data-aos="zoom-in" data-aos-duration="1000">Better skin health<br> starts here.</h1>
+      <div class="hero-buttons d-flex flex-wrap">
+        <a href="contact.html#contact" class="btn btn-primary-custom mb-2">Schedule Appointment</a>
+        <a href="contact.html#contact" class="btn btn-secondary-custom mb-2">Find A Location</a>
+      </div>
+    </div>
+
+    <!-- Right Images -->
+    <div class="hero-image-wrapper mb-1 mb-md-0">
+      <img src="images/Heros-01.png" alt="Girl" class="girl">
+      <img src="images/leaf-background-removebg-preview.png" alt="Leaf" class="leaf">
+    </div>
+  </section>
+
+
+  <section class="container-fluid py-5 feature-section">
+  <div class="row g-4 justify-content-center">
+
+    <!-- Feature 1 -->
+    <div class="col-lg-3 col-md-6 col-12" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="300">
+      <div class="feature-box">
+        <i class="bi bi-gear-wide-connected feature-icon"></i>
+        <h5>Advanced Equipment</h5>
+        <p>We use modern tools and techniques for effective treatments.</p>
+      </div>
+    </div>
+
+    <!-- Feature 2 -->
+    <div class="col-lg-3 col-md-6 col-12" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="400">
+      <div class="feature-box">
+        <i class="bi bi-person-check feature-icon"></i>
+        <h5>Expert Professionals</h5>
+        <p>Our team includes skilled dermatologists with years of experience.</p>
+      </div>
+    </div>
+
+    <!-- Feature 3 -->
+    <div class="col-lg-3 col-md-6 col-12" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="500">
+      <div class="feature-box">
+        <i class="bi bi-heart-pulse feature-icon"></i>
+        <h5>Personalized Care</h5>
+        <p>Customized treatment plans tailored to your skin needs.</p>
+      </div>
+    </div>
+
+    <!-- Feature 4 -->
+    <div class="col-lg-3 col-md-6 col-12" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="600">
+      <div class="feature-box">
+        <i class="bi bi-shield-check feature-icon"></i>
+        <h5>Safe Procedures</h5>
+        <p>All our treatments follow strict safety and hygiene standards.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <section class="container-fluid mb-5 pb-5 py-0 g-0 Services overflow-hidden">
+    <div class="section-heading">
+      <p class="mt-4 mb3">Our Services</p>
+      <h2 class="mb-5">Our Specialties</h2>
+    </div>
+
+    <div class="scroll-wrapper">
+    <div class="row g-4  image-grid-row scroll-content">
+      <!-- Box 1 -->
+      <div class="col-12 col-md-6 col-lg-3"  data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+        <div class="position-relative service-box">
+          <img src="images/Dermajpg-01.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+         <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+            <h5 class="fw-bold overlay-text-left">Nadi Parikshan</h5>
+            <p class=" text-primary overlay-text-left">Precise Pulse Diagnosis</p>
+         </div>
+         
+         <div class="hover-overlay">
+          <p>
+            Discover the language of your body through the ancient art of Nadi 
+            Parikshan. This powerful Ayurvedic diagnostic method helps us 
+            understand your unique body constitution, detect imbalances, 
+            and create a treatment plan tailored just for you
+          </p>
+         </div>
+        </div>
+      </div>
+
+     <!-- Box 2 -->
+      <div class="col-12 col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="400">
+        <div class="position-relative service-box">
+          <img src="images/Dermajpg-02.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+          <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+            <h5 class=" fw-bold overlay-text-left">Holistic Care</h5>
+            <p class=" text-primary overlay-text-left">Relax & Restore</p>
+          </div>
+          <div class="hover-overlay">
+          <p>
+           Indulge in deeply relaxing Ayurvedic therapies designed to melt 
+           away stress, improve circulation, and revive your energy. From head
+            massages to full-body rejuvenation, every session is a step towards
+             mind-body harmony.
+          </p>
+         </div>
+        </div>
+      </div>
+
+      <!-- Box 3 -->
+     <div class="col-12 col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="500">
+      <div class="position-relative service-box">
+        <img src="images/Dermajpg-03.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+        <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+          <h5 class=" fw-bold overlay-text-left">Regenerative Facials </h5>
+          <p class=" text-primary overlay-text-left">Natural Glow</p>
+        </div>
+        <div class="hover-overlay">
+          <p>
+            Advanced skin treatments that combine Ayurvedic botanicals and modern 
+            dermal science to boost collagen, hydrate deeply, and give your skin a
+             healthy, luminous glow. Perfect for skin revival at any age.
+          </p>
+         </div>
+      </div>
+    </div>
+
+      <!-- Box 4 -->
+    <div class="col-12 col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="600">
+      <div class="position-relative service-box">
+        <img src="images/Dermajpg-04.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+        <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+          <h5 class=" fw-bold overlay-text-left">Anti-Aging Treatments</h5>
+          <p class=" text-primary overlay-text-left">Natural Elegance</p>
+        </div>
+        <div class="hover-overlay">
+          <p>
+            Smooth, firm, and lift with non-invasive anti-aging solutions. 
+            By merging herbal actives with advanced aesthetic technology, we help
+             you age gracefully while keeping your skin vibrant and youthful.
+          </p>
+         </div>
+      </div>
+    </div>
+
+    <!--Box 5 -->
+    <div class="col-12 col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="700">
+      <div class="position-relative service-box">
+        <img src="images/Dermajpg-04.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+        <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+          <h5 class=" fw-bold overlay-text-left">Ayurvedic Healing </h5>
+          <p class=" text-primary overlay-text-left">Root Cause Wellness</p>
+        </div>
+        <div class="hover-overlay">
+          <p>
+            From chronic pain to digestive issues, Ayurvedic therapies aim to heal
+             the body from the inside out. We focus on restoring natural balance, 
+             detoxifying the system, and enhancing overall vitality.
+          </p>
+         </div>
+      </div>
+    </div>
+
+    <!--Box 6 -->
+    <div class="col-12 col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">
+      <div class="position-relative service-box">
+        <img src="images/Dermajpg-04.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+        <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+          <h5 class="fw-bold overlay-text-left">Permanent Makeup </h5>
+          <p class=" text-primary overlay-text-left">Everyday Beauty</p>
+        </div>
+        <div class="hover-overlay">
+          <p>
+            Wake up ready! Our safe, natural-looking permanent makeup techniques 
+            for eyebrows, eyeliner, and lips give you confidence and convenience 
+            all day, every day.
+          </p>
+         </div>
+      </div>
+    </div>
+
+    <!--Box 7-->
+    <div class="col-12 col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="900">
+      <div class="position-relative service-box">
+        <img src="images/Dermajpg-04.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+        <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+          <h5 class=" fw-bold overlay-text-left">Cosmetic Solutions</h5>
+          <p class=" text-primary overlay-text-left">Advanced Skin Care</p>
+        </div>
+        <div class="hover-overlay">
+          <p>
+            From acne and pigmentation to scar and hair fall treatments, our 
+            cosmetic dermatology services use cutting-edge equipment and expert 
+            care for visible, lasting results.
+          </p>
+         </div>
+      </div>
+    </div>
+
+    <!--Box 8 -->
+    <div class="col-12 col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1000">
+      <div class="position-relative service-box">
+        <img src="images/Dermajpg-04.jpg" class="img-fluid w-100" style="height: 500px; object-fit: cover; border-radius: 8px;" alt="Icon">
+        <div class="position-absolute top-50 start-0 translate-middle-y bg-white px-3 py-2 shadow-sm overlay-text-box">
+          <h5 class=" fw-bold overlay-text-left">Weight Management </h5>
+          <p class=" text-primary overlay-text-left">Wellness Transformation</p>
+        </div>
+        <div class="hover-overlay">
+          <p>
+            Personalized weight loss programs that combine Ayurvedic nutrition, 
+            metabolic therapies, and lifestyle guidance to help you look and feel 
+            your best — without extreme diets or unsafe shortcuts.
+          </p>
+         </div>
+      </div>
+    </div>
+    </div>
+  </div>
+  </section>
+
+
+  <!-- About Us Section -->
+
+  <!-- Video Background -->
+  <div class="about-video-wrapper ">
+    <iframe class="about-video"
+      src="https://www.youtube-nocookie.com/embed/6FqYFsy-BDk?controls=0&rel=0&playsinline=1"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen></iframe>
+  
+  </div>
+
+ <section class="about-us-section">
+  <div class="container about-content-wrapper">
+    <!-- Left Content -->
+    <div class="about-left">
+      <small class="section-subtitle">ABOUT US</small>
+      <h2 class="about-title">
+        Patient-centered care to <br>
+        achieve a lifetime of <br>
+        <span>confidence in your skin</span>
+      </h2>
+    </div>
+
+    <!-- Right Content -->
+    <div class="about-right">
+      <p class="about-text">
+        Dr. Bhairavi, the visionary Founder of 
+        Dr Wellness -- Ayurveda & Aesthetics Clinic, is a distinguished 
+        practitioner with over seven years of expertise in harmonising the 
+        timeless principles of Ayurveda with the precision of advanced aesthetic 
+        science.
+        <br><br>
+        Her forte lies in celebrity clinical cosmetology, delivering impeccably 
+        natural and refined results tailored  to individual needs.
+      </p>
+
+      <div class="about-tiles">
+        <div class="tile">✔️ safety & quality</div>
+        <div class="tile">✔️ research & data driven</div>
+      </div>
+
+      <a href="about.html" class="about-btn">Read About Us</a>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="skin-health-section container-fluid">
+  <div class="row g-0">
+    <div class="row align-items-center g-0">
+      <div class="col-md-6 col-lg-8 skin-health-image">
+        <img src="images/skincare.png" alt="Skin Care" class="img-fluid">
+      </div>
+      <div class="col-md-6 col-lg-4 skin-health-content">
+        <div class="onimage">
+        <h2 class="skin-text "><span>Skin Health Medical</span><br><strong>Dermatology</strong></h2>
+        <p>
+          Skin Health Medical focuses on dermatology, diagnosing, treating, and 
+          preventing skin conditions, promoting healthy skin,
+          and enhancing overall skin wellness.
+        </p>
+        
+        <div class="skin-health-stats">
+          <div>
+            <!-- <h3 >40<span class="text-dark">+</span></h3> -->
+             <h3 class="counter" data-target="5">0<span class="text-dark">+</span></h3>
+            <p>Years of Patient-<br>Focused Care</p>
+          </div>
+          <div>
+            <!-- <h3>75<span class="text-dark">%</span></h3> -->
+             <h3 class="counter" data-target="75">0<span class="text-dark">%</span></h3>
+            <p>Integrated<br>Skincare for Life!</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- <section class="container-fluid py-5 our-doctors-section mt-5 mb-6 pt-5 pb-5">
+  <div class="container text-center mb-5">
+    <small class="text-uppercase text-primary">Our Physicians</small>
+    <h2 class="display-5 fw-bold">Our Team of Highly-<br>Trained Professionals</h2>
+  </div>
+
+  <div class="container">
+    <div class="row justify-content-center gy-5 gx-4"> -->
+      
+      <!-- Doctor Card 1 -->
+      <!-- <div class="col-md-6 col-lg-3 " data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+       <div class="doctor-card">
+  <div class="doctor-image-wrapper position-relative">
+    <img src="images/OIP (3).jpeg" alt="Dr. Allison Skye" class="img-fluid">
+
+    <div class="hover-overlay">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="doctor-info position-absolute text-white shadow-lg">
+      <h5 class="mb-1">Dr. Allison Skye</h5>
+      <small>Dermatology Director</small>
+    </div>
+  </div>
+</div>
+
+      </div> -->
+
+      <!-- Doctor Card 2 -->
+      <!-- <div class="col-md-6 col-lg-3 " data-aos="fade-left" data-aos-duration="1000" data-aos-delay="600">
+        <div class="doctor-card">
+          <div class="doctor-image-wrapper position-relative">
+            <img src="images/doctor (1).jpeg" alt="Sara Radiance" class="img-fluid">
+
+            <div class="hover-overlay">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+            <div class="doctor-info position-absolute text-white shadow-lg">
+              <h5 class="mb-1">Sara Radiance</h5>
+              <small>Skincare Specialist</small>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Doctor Card 3 -->
+      <!-- <div class="col-md-6 col-lg-3 " data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">
+        <div class="doctor-card">
+          <div class="doctor-image-wrapper position-relative">
+            <img src="images/doctor (2).jpeg" alt="Olivia Wellton" class="img-fluid">
+
+            <div class="hover-overlay">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+            <div class="doctor-info position-absolute text-white shadow-lg">
+              <h5 class="mb-1">Olivia Wellton</h5>
+              <small>Cosmetic Dermatology</small>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Doctor Card 4 -->
+      <!-- <div class="col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+        <div class="doctor-card">
+          <div class="doctor-image-wrapper position-relative">
+            <img src="images/OIP (2).jpeg" alt="Dermi Bella" class="img-fluid">
+            <div class="hover-overlay">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+            <div class="doctor-info position-absolute text-white shadow-lg">
+              <h5 class="mb-1">Dermi Bella</h5>
+              <small>Dermatology Nurse</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section> -->
+
+
+<section class="derma-section py-5 mt-5 pt-5">
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-md-6" >
+        <div class="derma-card position-relative rounded ">
+          <img src="images/dermaimg1.png" alt="Derma" class="img-fluid derma-img">
+          <div class="derma-text">
+            <h2 class="h4 fw-bold mt-0" data-aos="zoom-in-left" data-aos-duration="1000" data-aos-delay="300">Derma Membership</h2>
+            <p class="mt-4" data-aos="zoom-in-right" data-aos-duration="1000" data-aos-delay="400">Exclusive Offers, Priority Appointments, & More</p>
+            <a href="services.html">
+                <button class="derma-btn" data-aos="zoom-in-down" data-aos-duration="1000" data-aos-delay="500">Learn More</button>
+            </a>   
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="derma-card position-relative rounded ">
+          <img src="images/dermaimg2.png" alt="Cosmetic" class="img-fluid derma-img">
+          <div class="Cosmetic-text">
+            <h2 class="h4 mt-4 Cosmetic fw-bold" data-aos="zoom-in-left" data-aos-duration="1000" data-aos-delay="300">Cosmetic Treatments</h2>
+            <p data-aos="zoom-in-right" data-aos-duration="1000" data-aos-delay="400">Laser Hair Removal, BOTOX & More</p>
+            <a href="services.html">
+               <button class="derma-btn dark" data-aos="zoom-in-down" data-aos-duration="1000" data-aos-delay="500">See More</button>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Top CTA Box -->
+<section class="container my-5 CTABox ">
+  <div class="row CTABoxrow cta-box bg-white shadow rounded py-4 px-3 align-items-center justify-content-between text-center text-md-start">
+    <!-- Left Box -->
+    <div class="col-md-5 d-flex align-items-center gap-3">
+       <!-- Mail Icon Section -->
+          <a href="contact.html" class="clickable-circle" style="text-decoration: none; color: inherit;">
+    <div class="cta-icon rounded-circle bg-icon d-flex align-items-center justify-content-center">
+      <i class="fas fa-envelope text-white"></i>
+    </div>
+    </a>
+      <div>
+        <small class="text-muted fst-italic">Request More Information</small><br>
+         <a href="contact.html" class="clickable-text">
+        <strong class="text-primary fs-5">Schedule your appointment</strong>
+        </a>
+      </div>
+    </div>
+
+    <!-- Vertical Divider -->
+    <div class="d-none d-md-block col-md-1 text-center">
+      <div class="vr mx-auto" style="height: 60px;"></div>
+    </div>
+
+    <!-- Right Box -->
+    <div class="col-md-5 d-flex align-items-center gap-3 mt-4 mt-md-0 justify-content-md-end">
+      <div class="text-end">
+        <small class="text-muted fst-italic">Derma Practice Highlight</small><br>
+        <a href="https://wa.me/7219030261" target="_blank" class="clickable-text">
+        <strong class="text-primary fs-5">Request a Consultation</strong>
+        </a>
+      </div>  
+      <!-- Call Icon Section -->
+       <a href="https://wa.me/7219030261" target="_blank" class="clickable-circle" style="text-decoration: none; color: inherit;">
+    <div class="cta-icon rounded-circle bg-icon d-flex align-items-center justify-content-center">
+      <i class="fas fa-phone-alt text-white"></i>
+    </div>
+    </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="pt-5 pb-3 footer" >
+  <div class="container">
+    <div class="row gy-4">
+      <!-- Left Side -->
+      <div class="col-lg-4">
+        <div class="mb-3">
+          <img src="images/logo1.png" alt="Logo" class="mb-2" width="150" height="150px">
+          <p class="text-muted">At Dr Wellness, beauty is more than skin deep — it is a reflection of inner health and balance</p>
+        </div>
+
+        <!-- Email form -->
+        <form class="d-flex mb-3 position-relative" style="max-width: 300px;">
+          <input type="email" class="form-control border-0 border-bottom rounded-0 bg-transparent" placeholder="Your email address">
+          <button type="submit" class="btn bg-icon position-absolute end-0 top-0"><i class="bi bi-arrow-right"></i></button>
+        </form>
+        <small class="text-muted">Newsletter Receive the latest news from us.</small>
+
+        <!-- Social icons -->
+        <div class="mt-3 ">
+          <p class="mb-1 text-muted mb-4">Follow us on :</p>
+          <div class="d-flex gap-2">
+            <a href="#"><i class="bi bi-facebook text-white bg-icon p-2 rounded"></i></a>
+            <a href="#"><i class="bi bi-twitter text-white bg-icon p-2 rounded"></i></a>
+            <a href="#"><i class="bi bi-instagram text-white bg-icon p-2 rounded"></i></a>
+            <a href="#"><i class="bi bi-youtube text-white bg-icon p-2 rounded"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="col-lg-8">
+        <div class="row">
+          <!-- About -->
+          <div class="col-6 col-md-3">
+            <h6 class="fw-bold text-dark">About</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-muted text-decoration-none">Patient Forms</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Patient Portal</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Insurance</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Pricing</a></li>
+            </ul>
+          </div>
+          <!-- Services -->
+          <div class="col-6 col-md-3">
+            <h6 class="fw-bold text-dark">Services</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-muted text-decoration-none">General Dermatology</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Cosmetic Dermatology</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Skincare Product</a></li>
+              <li><a href="#" class="text-muted text-decoration-none">Plastic Surgery</a></li>
+            </ul>
+          </div>
+          <!-- Working hours -->
+          <div class="col-12 col-md-6">
+            <h6 class="fw-bold text-dark">Working hours</h6>
+            <p class="text-muted mb-1">Mon – Fri: 10.00 am – 18:00 pm</p>
+            <p class="text-muted mb-3">Saturday: 10:00 am – 17:00 pm</p>
+
+            <h6 class="fw-bold text-dark">Our address</h6>
+            <p class="text-muted">9 AVENUES COMMERCIAL BUILDING, NEEL 9 , ABOVE CCD 
+                2 FLOOR, WAKAD PUNE 411057</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="text-center mt-4 pt-3 border-top">
+      <small class="text-muted">
+        Copyright © 2025 | powered by 
+        <a href="https://imagin8tech.com" target="_blank" style="text-decoration: none; color: #c89b3c;">
+          Imagin8 Technologies
+       </a>
+      </small>
+    </div>
+  </div>
+</footer>
+
+<!--For mouse draginf left right our services -->
+<script>
+const scrollWrapper = document.querySelector('.scroll-wrapper');
+
+let isDown = false;
+let startX;
+let scrollLeft;
+
+// Mouse Events
+scrollWrapper.addEventListener('mousedown', (e) => {
+  isDown = true;
+  startX = e.pageX - scrollWrapper.offsetLeft;
+  scrollLeft = scrollWrapper.scrollLeft;
+});
+scrollWrapper.addEventListener('mouseleave', () => { isDown = false; });
+scrollWrapper.addEventListener('mouseup', () => { isDown = false; });
+scrollWrapper.addEventListener('mousemove', (e) => {
+  if(!isDown) return;
+  e.preventDefault();
+  const x = e.pageX - scrollWrapper.offsetLeft;
+  const walk = (x - startX) * 2;
+  scrollWrapper.scrollLeft = scrollLeft - walk;
+});
+
+// Touch Events (mobile)
+scrollWrapper.addEventListener('touchstart', (e) => {
+  isDown = true;
+  startX = e.touches[0].pageX - scrollWrapper.offsetLeft;
+  scrollLeft = scrollWrapper.scrollLeft;
+});
+scrollWrapper.addEventListener('touchend', () => { isDown = false; });
+scrollWrapper.addEventListener('touchcancel', () => { isDown = false; });
+scrollWrapper.addEventListener('touchmove', (e) => {
+  if(!isDown) return;
+  const x = e.touches[0].pageX - scrollWrapper.offsetLeft;
+  const walk = (x - startX) * 2;
+  scrollWrapper.scrollLeft = scrollLeft - walk;
+});
+</script>
+
+<script>
+  const counters = document.querySelectorAll('.counter');
+
+  counters.forEach(counter => {
+    const target = parseInt(counter.getAttribute('data-target'));
+    let count = 0;
+    const duration = 1500; // total animation duration in ms
+    const stepTime = Math.ceil(duration / target);
+
+    const interval = setInterval(() => {
+      count++;
+      // preserve existing span content
+      let spanContent = counter.innerHTML.includes('+') ? '+' : '%';
+      counter.innerHTML = count + '<span class="text-dark">' + spanContent + '</span>';
+      if(count >= target){
+        clearInterval(interval);
+      }
+    }, stepTime);
+  });
+</script>
+
+<!-- aos -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
